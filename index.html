@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orų prognozės</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Orų prognozės</h1>
+
+    <form id="add-form">
+      <input id="city-input" type="text" placeholder="Įveskite miesto pavadinimą">
+      <button id="add-btn" type="submit">Pridėti miestą</button>
+    </form>
+    <p id="message"></p>
+
+    <div class="date-filter">
+      <label for="day-select">Pasirinkite prognozės datą:</label>
+      <select id="day-select">
+        <option value="0">Šiandien</option>
+        <option value="1">Rytoj</option>
+      </select>
+    </div>
+
+    <h2>Pagrindiniai miestai</h2>
+    <section id="main-grid" class="grid"></section>
+
+    <h2>Pridėti miestai</h2>
+    <section id="saved-grid" class="grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
